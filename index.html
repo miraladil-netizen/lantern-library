@@ -1,4 +1,37 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Lantern Library</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;background:#080e2d;color:#fff3d6;font:1.2rem/1.5 Georgia,serif}</style></head>
-<body><h1>Lantern Library</h1><p>Opening soon.</p></body></html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Lantern Library</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080e2d"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: https://everyayah.com; connect-src 'self' blob: https://everyayah.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="description" content="A calm, hand-painted night adventure. Follow a cat through a library of lanterns and learn to recite Al-Fatiha and four short surahs, line by line.">
+<meta name="theme-color" content="#03050f">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lantern Library">
+<meta property="og:description" content="A calm, hand-painted night adventure. Follow a cat through a library of lanterns and learn to recite Al-Fatiha and four short surahs, line by line.">
+<link rel="canonical" href="https://miraladil-netizen.github.io/lantern-library/">
+<meta property="og:url" content="https://miraladil-netizen.github.io/lantern-library/">
+<meta property="og:image" content="https://miraladil-netizen.github.io/lantern-library/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/alegreya-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="art/outside.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.7002444fb5.css">
+</head>
+<body>
+<div id="view"><div id="stage"></div><canvas id="air" aria-hidden="true"></canvas></div>
+<div id="title"><h1>Lantern Library</h1><p>A quiet place to learn the words of prayer.</p></div>
+<button id="mute" type="button" aria-label="Mute all sound" aria-pressed="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path class="waves" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="cross" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+<button id="gear" type="button" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M5.5 18.5l2.1-2.1M16.4 7.6l2.1-2.1"/></svg></button>
+<button id="hereb" type="button" hidden>What’s here</button><button id="bag" class="quiet" hidden>Satchel</button><button id="mapb" class="quiet" hidden>Map</button><button id="pin" type="button" hidden></button>
+<div id="bar" role="status" hidden></div>
+<section id="lesson" hidden aria-label="Lesson"></section>
+<div id="modal" hidden><div id="card" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+<div id="fade" aria-hidden="true"></div>
+
+<nav id="legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<noscript><p>Lantern Library needs JavaScript to play.</p></noscript>
+<script src="game.c97eaf136b.js"></script>
+</body></html>

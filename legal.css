@@ -1,0 +1,5 @@
+@font-face{font-family:Sans;src:url(fonts/alegreya-sans-latin-400-normal.woff2)}
+:root{color-scheme:dark}
+body{max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;background:#080e2d;color:#fff3d6;font:400 1.15rem/1.55 Sans,"Trebuchet MS",sans-serif}
+h1{font-size:2.2rem;line-height:1.15;margin:1.5rem 0 .25rem}h2{font-size:1.35rem;margin:2rem 0 .25rem}
+a{color:#ffc759}small{color:#c9cfee;font-size:1rem}
